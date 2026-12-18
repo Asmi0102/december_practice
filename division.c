@@ -1,7 +1,7 @@
 #include<stdio.h>
 int main()
 {
-    int a=10 , b=5;
-    printf("%d",a % b);
+    int age=20;
+    printf("%d",age >=18 && age <=25);
     return 0;
 }
